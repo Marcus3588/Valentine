@@ -1,4 +1,4 @@
-/* ======== GLOBAL RESET ======== */
+/* GLOBAL RESET */
 * {
   margin: 0;
   padding: 0;
@@ -7,14 +7,20 @@
 }
 
 body {
-  background-color: #fff8f9;
+  background-color: #f0f8ff;
   color: #333;
   line-height: 1.6;
 }
 
 /*  HEADER */
 .site-header {
-	
+	position:fixed;
+	top:0;
+	left: 0;
+	width:100%;
+	background-color: #fff;
+	z-index: 1000;
+
   background: linear-gradient(135deg, #ffdde1, #ee9ca7);
   padding: 1rem 2rem;
   box-shadow: 0 4px 10px rgba(0,0,0,0.05);
@@ -353,3 +359,4 @@ body {
 		justify-content: center;
 	}
 }
+
